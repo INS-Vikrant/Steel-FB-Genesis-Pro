@@ -66,7 +66,7 @@ The engine follows a sophisticated **Genesis Pipeline**:
 
 ### 2. Clone & Install
 ```bash
-git clone https://github.com/vikrant-project/Steel-FB-Genesis-Pro
+git clone https://github.com/vikrantproject/Steel-FB-Genesis-Pro
 cd Steel-FB-Genesis-Pro
 pip install steel-sdk playwright python-telegram-bot pytz requests
 ```
